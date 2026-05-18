@@ -32,6 +32,27 @@
   const fabBar = document.createElement('div');
   fabBar.id = 'wa-fab-bar';
   fabBar.innerHTML = `
+    <div class="float-district" id="wa-float-district">
+      <button class="float-district__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="wa-float-district-menu">
+        <span class="float-district__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/>
+            <rect x="8.8" y="6.4" width="6.4" height="7.2" rx="0.6"/>
+            <line x1="10.4" y1="8.2" x2="10.4" y2="9.4"/>
+            <line x1="13.6" y1="8.2" x2="13.6" y2="9.4"/>
+            <line x1="10.4" y1="10.8" x2="10.4" y2="12"/>
+            <line x1="13.6" y1="10.8" x2="13.6" y2="12"/>
+          </svg>
+        </span>
+        <span class="float-district__label">地區<br>分析</span>
+      </button>
+      <div class="float-district__menu" id="wa-float-district-menu" role="menu" hidden>
+        <div class="float-district__menu-title">地區樓盤分析</div>
+        <a class="float-district__item" href="/ho-man-tin-property.html" role="menuitem">何文田樓盤分析</a>
+        <a class="float-district__item" href="/kowloon-tong-property.html" role="menuitem">九龍塘樓盤分析</a>
+        <a class="float-district__item" href="/other-districts-property.html" role="menuitem">其他地區樓盤分析</a>
+      </div>
+    </div>
     <a class="float-btn" href="https://www.youtube.com/@jeffleung2131" target="_blank" rel="noopener">
       <div class="float-btn__icon float-btn__icon--yt"><svg viewBox="0 0 24 24" width="14" height="14" fill="#fff"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></div>
       <span class="float-btn__label">YouTube</span>
@@ -50,6 +71,37 @@
     </a>
   `;
   document.body.appendChild(fabBar);
+
+  /* ---- DISTRICT DROPDOWN TOGGLE ---- */
+  const districtWrap = fabBar.querySelector('#wa-float-district');
+  if (districtWrap) {
+    const btn = districtWrap.querySelector('.float-district__btn');
+    const menu = districtWrap.querySelector('.float-district__menu');
+    const close = () => {
+      districtWrap.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+      menu.hidden = true;
+    };
+    const open = () => {
+      districtWrap.classList.add('is-open');
+      btn.setAttribute('aria-expanded', 'true');
+      menu.hidden = false;
+    };
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (districtWrap.classList.contains('is-open')) {
+        close();
+      } else {
+        open();
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (!districtWrap.contains(e.target)) close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') close();
+    });
+  }
 
   /* ---- STICKY BOTTOM CTA ---- */
   const stickyCta = document.createElement('div');
