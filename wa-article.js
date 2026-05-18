@@ -12,7 +12,7 @@
   nav.id = 'wa-nav';
   nav.innerHTML = `
     <a class="wa-nav__left" href="/">
-      <img class="wa-nav__avatar" src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40">
+      <img class="wa-nav__avatar" src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40" decoding="async" fetchpriority="low">
       <div class="wa-nav__info">
         <span class="wa-nav__name">梁愈德 Jeff Leung</span>
         <span class="wa-nav__sub">中原地產 · S-514216 · +852-9252-8833</span>
@@ -107,7 +107,7 @@
   const stickyCta = document.createElement('div');
   stickyCta.id = 'wa-sticky-cta';
   stickyCta.innerHTML = `
-    <img src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40">
+    <img src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40" loading="lazy" decoding="async">
     <div class="wa-cta__text">
       <div class="wa-cta__name">梁愈德 Jeff Leung</div>
       <div class="wa-cta__sub">中原地產 · S-514216 · +852-9252-8833</div>

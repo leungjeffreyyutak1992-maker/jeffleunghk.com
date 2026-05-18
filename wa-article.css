@@ -4,8 +4,11 @@
    All article pages auto-inherit this style
    ============================================================ */
 
-/* ===== FONTS ===== */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+/* ===== FONTS =====
+   Noto Sans TC is loaded via <link rel="stylesheet"> in each page's <head>
+   (with preconnect to fonts.gstatic.com) so that font CSS is fetched in
+   parallel with this stylesheet instead of serially via @import.
+   ===== */
 
 /* ===== RESET BODY & BACKGROUND ===== */
 :root {
