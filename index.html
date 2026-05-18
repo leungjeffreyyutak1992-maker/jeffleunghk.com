@@ -239,7 +239,11 @@
   </nav>
 
   <div class="hero">
-    <img src="/jeff-12.jpg" class="hero__photo" alt="梁愈德 Jeff Leung" width="110" height="110" decoding="async" fetchpriority="high">
+    <picture>
+      <source type="image/webp" srcset="/jeff-12-240w.webp 240w, /jeff-12-360w.webp 360w" sizes="110px">
+      <source type="image/jpeg" srcset="/jeff-12-240w.jpg 240w, /jeff-12-360w.jpg 360w" sizes="110px">
+      <img src="/jeff-12-240w.jpg" class="hero__photo" alt="梁愈德 Jeff Leung" width="110" height="110" decoding="async" fetchpriority="high">
+    </picture>
     <div class="hero__name">梁愈德 Jeff Leung</div>
     <div class="hero__license">中原地產代理 · 牌照 S-514216</div>
     <div class="hero__tags">
