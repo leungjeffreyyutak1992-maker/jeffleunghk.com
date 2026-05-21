@@ -39,8 +39,8 @@
       <span class="float-btn__label">地區<br>分析</span>
       <div class="float-area-dropdown" id="fab-area-dropdown">
         <div class="float-area-dropdown__title">地區樓盤分析</div>
-        <a href="/ho-man-tin-property.html">34校網｜何文田及啟德樓盤分析</a>
-        <a href="/ventris-road-area.html">31校網｜京士柏樓盤分析</a>
+        <a href="/school-net-34-property.html">34校網｜何文田及啟德樓盤分析</a>
+        <a href="/school-net-31-property.html">31校網｜京士柏樓盤分析</a>
         <a href="/school-net-41-property.html">41校網｜九龍塘樓盤分析</a>
         <a href="/school-net-40-property.html">40校網｜又一村及延坪道一帶樓盤分析</a>
         <a href="/sai-kung-property.html">西貢｜西貢及清水灣新樓盤分析</a>
