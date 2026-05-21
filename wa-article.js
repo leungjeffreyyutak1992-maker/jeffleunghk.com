@@ -43,6 +43,8 @@
         <a href="/ventris-road-area.html">31校網｜京士柏樓盤分析</a>
         <a href="/school-net-41-property.html">41校網｜九龍塘樓盤分析</a>
         <a href="/school-net-40-property.html">40校網｜又一村及延坪道一帶樓盤分析</a>
+        <a href="/sai-kung-property.html">西貢｜西貢及清水灣新樓盤分析</a>
+        <a href="/island-east-property.html">港島東｜天后及北角以東新樓盤分析</a>
       </div>
     </div>
     <a class="float-btn" href="https://www.youtube.com/@jeffleung2131" target="_blank" rel="noopener">
