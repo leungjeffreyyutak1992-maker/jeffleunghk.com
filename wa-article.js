@@ -12,7 +12,7 @@
   nav.id = 'wa-nav';
   nav.innerHTML = `
     <a class="wa-nav__left" href="/">
-      <img class="wa-nav__avatar" src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40" decoding="async" fetchpriority="low">
+      <img class="wa-nav__avatar" src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40">
       <div class="wa-nav__info">
         <span class="wa-nav__name">梁愈德 Jeff Leung</span>
         <span class="wa-nav__sub">中原地產 · S-514216 · +852-9252-8833</span>
@@ -32,26 +32,17 @@
   const fabBar = document.createElement('div');
   fabBar.id = 'wa-fab-bar';
   fabBar.innerHTML = `
-    <div class="float-district" id="wa-float-district">
-      <button class="float-district__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="wa-float-district-menu">
-        <span class="float-district__icon" aria-hidden="true">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/>
-            <rect x="8.8" y="6.4" width="6.4" height="7.2" rx="0.6"/>
-            <line x1="10.4" y1="8.2" x2="10.4" y2="9.4"/>
-            <line x1="13.6" y1="8.2" x2="13.6" y2="9.4"/>
-            <line x1="10.4" y1="10.8" x2="10.4" y2="12"/>
-            <line x1="13.6" y1="10.8" x2="13.6" y2="12"/>
-          </svg>
-        </span>
-        <span class="float-district__label">地區<br>分析</span>
-      </button>
-      <div class="float-district__menu" id="wa-float-district-menu" role="menu" hidden>
-        <div class="float-district__menu-title">地區樓盤分析</div>
-        <a class="float-district__item" href="/school-net-34-property.html" role="menuitem">34校網｜何文田及啟德樓盤分析</a>
-        <a class="float-district__item" href="/school-net-31-property.html" role="menuitem">31校網｜京士柏樓盤分析</a>
-        <a class="float-district__item" href="/school-net-41-property.html" role="menuitem">41校網｜九龍塘樓盤分析</a>
-        <a class="float-district__item" href="/school-net-40-property.html" role="menuitem">40校網｜又一村及延坪道一帶樓盤分析</a>
+    <div class="float-btn float-btn--area" id="fab-area-btn">
+      <div class="float-btn__icon float-btn__icon--area">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="#fff"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+      </div>
+      <span class="float-btn__label">地區<br>分析</span>
+      <div class="float-area-dropdown" id="fab-area-dropdown">
+        <div class="float-area-dropdown__title">地區樓盤分析</div>
+        <a href="/ho-man-tin-property.html">34校網｜何文田及啟德樓盤分析</a>
+        <a href="/ventris-road-area.html">31校網｜京士柏樓盤分析</a>
+        <a href="/school-net-41-property.html">41校網｜九龍塘樓盤分析</a>
+        <a href="/school-net-40-property.html">40校網｜又一村及延坪道一帶樓盤分析</a>
       </div>
     </div>
     <a class="float-btn" href="https://www.youtube.com/@jeffleung2131" target="_blank" rel="noopener">
@@ -73,42 +64,11 @@
   `;
   document.body.appendChild(fabBar);
 
-  /* ---- DISTRICT DROPDOWN TOGGLE ---- */
-  const districtWrap = fabBar.querySelector('#wa-float-district');
-  if (districtWrap) {
-    const btn = districtWrap.querySelector('.float-district__btn');
-    const menu = districtWrap.querySelector('.float-district__menu');
-    const close = () => {
-      districtWrap.classList.remove('is-open');
-      btn.setAttribute('aria-expanded', 'false');
-      menu.hidden = true;
-    };
-    const open = () => {
-      districtWrap.classList.add('is-open');
-      btn.setAttribute('aria-expanded', 'true');
-      menu.hidden = false;
-    };
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (districtWrap.classList.contains('is-open')) {
-        close();
-      } else {
-        open();
-      }
-    });
-    document.addEventListener('click', (e) => {
-      if (!districtWrap.contains(e.target)) close();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') close();
-    });
-  }
-
   /* ---- STICKY BOTTOM CTA ---- */
   const stickyCta = document.createElement('div');
   stickyCta.id = 'wa-sticky-cta';
   stickyCta.innerHTML = `
-    <img src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40" loading="lazy" decoding="async">
+    <img src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" width="40" height="40">
     <div class="wa-cta__text">
       <div class="wa-cta__name">梁愈德 Jeff Leung</div>
       <div class="wa-cta__sub">中原地產 · S-514216 · +852-9252-8833</div>
@@ -121,4 +81,16 @@
     </a>
   `;
   document.body.appendChild(stickyCta);
+  /* ---- AREA DROPDOWN TOGGLE ---- */
+  document.addEventListener('click', function(e) {
+    const btn = document.getElementById('fab-area-btn');
+    const dropdown = document.getElementById('fab-area-dropdown');
+    if (!btn || !dropdown) return;
+    if (btn.contains(e.target)) {
+      dropdown.classList.toggle('active');
+    } else {
+      dropdown.classList.remove('active');
+    }
+  });
+
 })();
