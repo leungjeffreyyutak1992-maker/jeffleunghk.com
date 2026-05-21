@@ -1,1129 +1,47 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="google-site-verification" content="9NwRJ2S22F-LP8grvZBsMoB6lO5iQ34ZimiMdKXGwDw" />
-  <title>爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地、帝庭園效應90年代蝕讓真相 | 梁愈德 Jeff Leung</title>
-  <meta name="description" content="爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋，向南高層更望維港海景。對於預算700至900萬、需要三房連車位的小家庭而言，爵士花園是區內最具競爭力的選擇。" />
-  <link rel="canonical" href="https://jeffleunghk.com/the-regalia.html" />
-  <style>
-/* base.css */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  -moz-text-size-adjust: none;
-  -webkit-text-size-adjust: none;
-  text-size-adjust: none;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-  scroll-behavior: smooth;
-  hanging-punctuation: first last;
-  scroll-padding-top: var(--space-16);
-}
-
-body {
-  min-height: 100dvh;
-  line-height: 1.6;
-  font-family: var(--font-body, sans-serif);
-  font-size: var(--text-base);
-  color: var(--color-text);
-  background-color: var(--color-bg);
-}
-
-img,
-picture,
-video,
-canvas,
-svg {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
-ul[role='list'],
-ol[role='list'] {
-  list-style: none;
-}
-input,
-button,
-textarea,
-select {
-  font: inherit;
-  color: inherit;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  text-wrap: balance;
-  line-height: 1.15;
-}
-p,
-li,
-figcaption {
-  text-wrap: pretty;
-  max-width: 72ch;
-}
-
-::selection {
-  background: oklch(from var(--color-primary) l c h / 0.25);
-  color: var(--color-text);
-}
-
-:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 3px;
-  border-radius: var(--radius-sm);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-button {
-  cursor: pointer;
-  background: none;
-  border: none;
-}
-table {
-  border-collapse: collapse;
-  width: 100%;
-}
-
-a,
-button,
-[role='button'],
-[role='link'],
-input,
-textarea,
-select {
-  transition:
-    color var(--transition-interactive),
-    background var(--transition-interactive),
-    border-color var(--transition-interactive),
-    box-shadow var(--transition-interactive);
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border-width: 0;
-}
-
-  </style>
-  <style>
-/* ============================
-   Jeff Leung Property — Design Tokens & Styles
-   Art Direction: Authoritative, warm, trustworthy — Hong Kong real estate
-   Palette: Deep navy + warm gold accent (professional trust + premium feel)
-   ============================ */
-
-:root {
-  /* Type Scale */
-  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
-  --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
-  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
-  --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
-  --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
-  --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
-  --text-3xl: clamp(2.5rem, 1rem + 4vw, 5rem);
-
-  /* Spacing */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
-  --space-24: 6rem;
-  --space-32: 8rem;
-
-  /* Radius */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.75rem;
-  --radius-xl: 1rem;
-  --radius-full: 9999px;
-
-  /* Transitions */
-  --transition-interactive: 180ms cubic-bezier(0.16, 1, 0.3, 1);
-
-  /* Content widths */
-  --content-narrow: 640px;
-  --content-default: 960px;
-  --content-wide: 1200px;
-  --content-full: 100%;
-
-  /* Font families */
-  --font-display: 'DM Serif Display', Georgia, serif;
-  --font-body: 'DM Sans', 'Helvetica Neue', sans-serif;
-}
-
-/* ===== LIGHT MODE ===== */
-:root,
-[data-theme='light'] {
-  --color-bg: #f8f7f4;
-  --color-surface: #ffffff;
-  --color-surface-2: #f2f1ed;
-  --color-surface-offset: #eae8e3;
-  --color-divider: #d8d5cf;
-  --color-border: #ccc9c2;
-  --color-text: #1a1a2e;
-  --color-text-muted: #5a5a6e;
-  --color-text-faint: #9a99a8;
-  --color-text-inverse: #f8f7f4;
-  --color-primary: #1a3a5c;
-  --color-primary-hover: #14304d;
-  --color-primary-active: #0e243b;
-  --color-accent: #c49a3c;
-  --color-accent-hover: #a8832e;
-  --color-accent-active: #8c6d22;
-  --color-success: #2e7d32;
-  --color-whatsapp: #25d366;
-  --shadow-sm: 0 1px 2px oklch(0.2 0.01 260 / 0.06);
-  --shadow-md: 0 4px 12px oklch(0.2 0.01 260 / 0.08);
-  --shadow-lg: 0 12px 32px oklch(0.2 0.01 260 / 0.12);
-}
-
-/* ===== DARK MODE ===== */
-[data-theme='dark'] {
-  --color-bg: #0f0f1a;
-  --color-surface: #1a1a2e;
-  --color-surface-2: #22223a;
-  --color-surface-offset: #1e1e32;
-  --color-divider: #2e2e44;
-  --color-border: #3a3a52;
-  --color-text: #e0dfd8;
-  --color-text-muted: #9a99a8;
-  --color-text-faint: #6a697a;
-  --color-text-inverse: #1a1a2e;
-  --color-primary: #5a8ab5;
-  --color-primary-hover: #4a7aa5;
-  --color-primary-active: #3a6a95;
-  --color-accent: #d4aa4c;
-  --color-accent-hover: #e0ba6c;
-  --color-accent-active: #eccc8c;
-  --color-success: #4caf50;
-  --color-whatsapp: #25d366;
-  --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.2);
-  --shadow-md: 0 4px 12px oklch(0 0 0 / 0.3);
-  --shadow-lg: 0 12px 32px oklch(0 0 0 / 0.4);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) {
-    --color-bg: #0f0f1a;
-    --color-surface: #1a1a2e;
-    --color-surface-2: #22223a;
-    --color-surface-offset: #1e1e32;
-    --color-divider: #2e2e44;
-    --color-border: #3a3a52;
-    --color-text: #e0dfd8;
-    --color-text-muted: #9a99a8;
-    --color-text-faint: #6a697a;
-    --color-text-inverse: #1a1a2e;
-    --color-primary: #5a8ab5;
-    --color-primary-hover: #4a7aa5;
-    --color-primary-active: #3a6a95;
-    --color-accent: #d4aa4c;
-    --color-accent-hover: #e0ba6c;
-    --color-accent-active: #eccc8c;
-    --color-success: #4caf50;
-    --color-whatsapp: #25d366;
-    --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.2);
-    --shadow-md: 0 4px 12px oklch(0 0 0 / 0.3);
-    --shadow-lg: 0 12px 32px oklch(0 0 0 / 0.4);
-  }
-}
-
-/* ===== GLOBAL LAYOUT ===== */
-.container {
-  max-width: var(--content-wide);
-  margin-inline: auto;
-  padding-inline: var(--space-4);
-}
-
-.container--narrow {
-  max-width: var(--content-default);
-}
-
-/* ===== SKIP LINK ===== */
-.skip-link {
-  position: absolute;
-  top: -100%;
-  left: var(--space-4);
-  background: var(--color-primary);
-  color: var(--color-text-inverse);
-  padding: var(--space-2) var(--space-4);
-  border-radius: var(--radius-md);
-  z-index: 100;
-  text-decoration: none;
-  font-size: var(--text-sm);
-}
-.skip-link:focus {
-  top: var(--space-2);
-}
-
-/* ===== HEADER ===== */
-.header {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background: oklch(from var(--color-bg) l c h / 0.92);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid oklch(from var(--color-text) l c h / 0.08);
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.header__inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-block: var(--space-3);
-  gap: var(--space-4);
-}
-
-.header__logo {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  text-decoration: none;
-  color: var(--color-text);
-}
-
-.header__logo-text {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  line-height: 1.2;
-}
-
-.header__logo-sub {
-  font-size: var(--text-xs);
-  color: var(--color-text-muted);
-  display: block;
-}
-
-.header__nav {
-  display: flex;
-  align-items: center;
-  gap: var(--space-1);
-}
-
-.header__nav a {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  text-decoration: none;
-  padding: var(--space-2) var(--space-3);
-  border-radius: var(--radius-md);
-}
-
-.header__nav a:hover,
-.header__nav a.active {
-  color: var(--color-text);
-  background: oklch(from var(--color-text) l c h / 0.06);
-}
-
-.header__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-/* Mobile hamburger */
-.hamburger {
-  display: none;
-  padding: var(--space-2);
-  color: var(--color-text);
-}
-
-@media (max-width: 767px) {
-  .header__nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    background: var(--color-surface);
-    flex-direction: column;
-    padding: var(--space-4);
-    border-bottom: 1px solid var(--color-divider);
-    box-shadow: var(--shadow-md);
-  }
-  .header__nav.is-open {
-    display: flex;
-  }
-  .header__nav a {
-    width: 100%;
-    padding: var(--space-3) var(--space-4);
-  }
-  .hamburger {
-    display: block;
-  }
-}
-
-/* ===== THEME TOGGLE ===== */
-.theme-toggle {
-  padding: var(--space-2);
-  color: var(--color-text-muted);
-  border-radius: var(--radius-md);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.theme-toggle:hover {
-  color: var(--color-text);
-  background: oklch(from var(--color-text) l c h / 0.06);
-}
-
-/* ===== HERO ===== */
-.hero {
-  padding: clamp(var(--space-12), 8vw, var(--space-24)) 0;
-  text-align: left;
-}
-
-.hero__grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-8);
-  align-items: center;
-}
-
-@media (min-width: 768px) {
-  .hero__grid {
-    grid-template-columns: 1.2fr 0.8fr;
-  }
-}
-
-.hero__badge {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  font-size: var(--text-xs);
-  color: var(--color-accent);
-  background: oklch(from var(--color-accent) l c h / 0.1);
-  padding: var(--space-1) var(--space-3);
-  border-radius: var(--radius-full);
-  margin-bottom: var(--space-4);
-  font-weight: 500;
-}
-
-.hero__title {
-  font-family: var(--font-display);
-  font-size: var(--text-2xl);
-  color: var(--color-text);
-  margin-bottom: var(--space-4);
-}
-
-.hero__subtitle {
-  font-size: var(--text-base);
-  color: var(--color-text-muted);
-  margin-bottom: var(--space-6);
-  max-width: 52ch;
-}
-
-.hero__cta-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
-}
-
-.hero__stats {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-4);
-  padding: var(--space-6);
-  background: var(--color-surface);
-  border-radius: var(--radius-xl);
-  box-shadow: var(--shadow-md);
-}
-
-.hero__stat-value {
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  color: var(--color-primary);
-}
-
-.hero__stat-label {
-  font-size: var(--text-xs);
-  color: var(--color-text-muted);
-  margin-top: var(--space-1);
-}
-
-/* ===== BUTTONS ===== */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  font-size: var(--text-sm);
-  font-weight: 500;
-  padding: var(--space-3) var(--space-5);
-  border-radius: var(--radius-md);
-  text-decoration: none;
-  cursor: pointer;
-  border: none;
-  min-height: 44px;
-}
-
-.btn--primary {
-  background: var(--color-primary);
-  color: var(--color-text-inverse);
-}
-.btn--primary:hover {
-  background: var(--color-primary-hover);
-}
-.btn--primary:active {
-  background: var(--color-primary-active);
-}
-
-.btn--whatsapp {
-  background: var(--color-whatsapp);
-  color: #fff;
-}
-.btn--whatsapp:hover {
-  background: #20bd5a;
-}
-
-.btn--outline {
-  background: transparent;
-  color: var(--color-text);
-  border: 1px solid oklch(from var(--color-text) l c h / 0.15);
-}
-.btn--outline:hover {
-  background: oklch(from var(--color-text) l c h / 0.05);
-}
-
-.btn--accent {
-  background: var(--color-accent);
-  color: #1a1a2e;
-}
-.btn--accent:hover {
-  background: var(--color-accent-hover);
-}
-
-/* ===== SECTIONS ===== */
-.section {
-  padding: clamp(var(--space-8), 6vw, var(--space-20)) 0;
-}
-
-.section--alt {
-  background: var(--color-surface-2);
-}
-
-.section__header {
-  margin-bottom: var(--space-8);
-}
-
-.section__eyebrow {
-  font-size: var(--text-xs);
-  color: var(--color-accent);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-weight: 600;
-  margin-bottom: var(--space-2);
-}
-
-.section__title {
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  color: var(--color-text);
-}
-
-.section__subtitle {
-  font-size: var(--text-base);
-  color: var(--color-text-muted);
-  margin-top: var(--space-2);
-  max-width: 60ch;
-}
-
-/* ===== SERVICE CARDS ===== */
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
-  gap: var(--space-4);
-}
-
-.service-card {
-  background: var(--color-surface);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
-  box-shadow: var(--shadow-sm);
-  transition: box-shadow var(--transition-interactive), transform var(--transition-interactive);
-}
-
-.service-card:hover {
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-}
-
-.service-card__icon {
-  width: 40px;
-  height: 40px;
-  color: var(--color-accent);
-  margin-bottom: var(--space-4);
-}
-
-.service-card__title {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  margin-bottom: var(--space-2);
-}
-
-.service-card__desc {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  line-height: 1.7;
-}
-
-/* ===== FAQ ===== */
-.faq-list {
-  max-width: var(--content-default);
-}
-
-.faq-item {
-  border-bottom: 1px solid oklch(from var(--color-text) l c h / 0.08);
-}
-
-.faq-item__question {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: var(--space-5) 0;
-  font-size: var(--text-base);
-  font-weight: 600;
-  color: var(--color-text);
-  text-align: left;
-  cursor: pointer;
-  gap: var(--space-4);
-  min-height: 44px;
-}
-
-.faq-item__question::after {
-  content: '+';
-  font-size: var(--text-lg);
-  color: var(--color-accent);
-  flex-shrink: 0;
-  transition: transform var(--transition-interactive);
-}
-
-.faq-item.is-open .faq-item__question::after {
-  content: '−';
-}
-
-.faq-item__answer {
-  display: none;
-  padding-bottom: var(--space-5);
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  line-height: 1.8;
-}
-
-.faq-item.is-open .faq-item__answer {
-  display: block;
-}
-
-/* ===== ARTICLES / BLOG ===== */
-.articles-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
-  gap: var(--space-6);
-}
-
-.article-card {
-  background: var(--color-surface);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: var(--shadow-sm);
-  text-decoration: none;
-  color: inherit;
-  transition: box-shadow var(--transition-interactive), transform var(--transition-interactive);
-  display: flex;
-  flex-direction: column;
-}
-
-.article-card:hover {
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-}
-
-.article-card__img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  background: var(--color-surface-2);
-}
-
-.article-card__body {
-  padding: var(--space-5);
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
-
-.article-card__tag {
-  font-size: var(--text-xs);
-  color: var(--color-accent);
-  font-weight: 600;
-  margin-bottom: var(--space-2);
-}
-
-.article-card__title {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  margin-bottom: var(--space-2);
-  line-height: 1.3;
-}
-
-.article-card__excerpt {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  line-height: 1.7;
-  flex: 1;
-}
-
-.article-card__meta {
-  font-size: var(--text-xs);
-  color: var(--color-text-faint);
-  margin-top: var(--space-3);
-}
-
-/* ===== DARK CARD TEXT OVERRIDES ===== */
-/* Cards with inline background (dark gradient cards) need white text */
-.article-card[style] .article-card__title {
-  color: #ffffff;
-}
-
-.article-card[style] .article-card__excerpt {
-  color: rgba(255, 255, 255, 0.82);
-}
-
-.article-card[style] .article-card__meta {
-  color: rgba(255, 255, 255, 0.55);
-}
-
-.article-card[style] .article-card__district,
-.article-card[style] .article-card__date {
-  color: rgba(255, 255, 255, 0.55);
-}
-
-/* ===== ARTICLE PAGE ===== */
-.article-page {
-  max-width: var(--content-narrow);
-  margin-inline: auto;
-  padding: clamp(var(--space-8), 6vw, var(--space-16)) var(--space-4);
-}
-
-.article-page__back {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  text-decoration: none;
-  margin-bottom: var(--space-6);
-}
-.article-page__back:hover {
-  color: var(--color-text);
-}
-
-.article-page__tag {
-  font-size: var(--text-xs);
-  color: var(--color-accent);
-  font-weight: 600;
-  margin-bottom: var(--space-2);
-}
-
-.article-page__title {
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  margin-bottom: var(--space-3);
-}
-
-.article-page__meta {
-  font-size: var(--text-xs);
-  color: var(--color-text-faint);
-  margin-bottom: var(--space-8);
-}
-
-.article-page__content h2 {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  margin-top: var(--space-8);
-  margin-bottom: var(--space-3);
-}
-
-.article-page__content h3 {
-  font-size: var(--text-base);
-  font-weight: 700;
-  margin-top: var(--space-6);
-  margin-bottom: var(--space-2);
-}
-
-.article-page__content p {
-  font-size: var(--text-base);
-  color: var(--color-text-muted);
-  line-height: 1.8;
-  margin-bottom: var(--space-4);
-}
-
-.article-page__content ul,
-.article-page__content ol {
-  padding-left: var(--space-6);
-  margin-bottom: var(--space-4);
-}
-
-.article-page__content li {
-  font-size: var(--text-base);
-  color: var(--color-text-muted);
-  line-height: 1.8;
-  margin-bottom: var(--space-2);
-}
-
-.article-page__content strong {
-  color: var(--color-text);
-  font-weight: 600;
-}
-
-.article-page__content table {
-  margin: var(--space-6) 0;
-  border: 1px solid oklch(from var(--color-text) l c h / 0.1);
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  font-size: var(--text-sm);
-}
-
-.article-page__content th {
-  background: var(--color-surface-2);
-  padding: var(--space-3) var(--space-4);
-  text-align: left;
-  font-weight: 600;
-  color: var(--color-text);
-}
-
-.article-page__content td {
-  padding: var(--space-3) var(--space-4);
-  border-top: 1px solid oklch(from var(--color-text) l c h / 0.06);
-  color: var(--color-text-muted);
-}
-
-/* CTA Box in articles */
-.article-cta {
-  background: var(--color-surface-2);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
-  margin-top: var(--space-8);
-  text-align: center;
-}
-
-.article-cta__title {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  margin-bottom: var(--space-2);
-}
-
-.article-cta__text {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  margin-bottom: var(--space-4);
-}
-
-/* ===== ABOUT ===== */
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-8);
-  align-items: start;
-}
-
-@media (min-width: 768px) {
-  .about-grid {
-    grid-template-columns: 1fr 1.5fr;
-  }
-}
-
-.about-card {
-  background: var(--color-surface);
-  border-radius: var(--radius-xl);
-  padding: var(--space-8);
-  text-align: center;
-  box-shadow: var(--shadow-sm);
-}
-
-.about-card__avatar {
-  width: 120px;
-  height: 120px;
-  border-radius: var(--radius-full);
-  background: var(--color-surface-2);
-  margin: 0 auto var(--space-4);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  color: var(--color-primary);
-}
-
-.about-card__name {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-}
-
-.about-card__role {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  margin-top: var(--space-1);
-}
-
-.about-card__licence {
-  font-size: var(--text-xs);
-  color: var(--color-text-faint);
-  margin-top: var(--space-1);
-}
-
-.about-card__contacts {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-  margin-top: var(--space-4);
-}
-
-.about-detail h2 {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  margin-bottom: var(--space-3);
-}
-
-.about-detail p {
-  font-size: var(--text-base);
-  color: var(--color-text-muted);
-  line-height: 1.8;
-  margin-bottom: var(--space-4);
-}
-
-.about-detail ul {
-  padding-left: var(--space-5);
-  margin-bottom: var(--space-6);
-}
-
-.about-detail li {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  line-height: 1.8;
-  margin-bottom: var(--space-1);
-}
-
-/* ===== CONTACT ===== */
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
-  gap: var(--space-4);
-}
-
-.contact-method {
-  background: var(--color-surface);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
-  text-align: center;
-  box-shadow: var(--shadow-sm);
-  text-decoration: none;
-  color: inherit;
-  transition: box-shadow var(--transition-interactive), transform var(--transition-interactive);
-  display: block;
-}
-
-.contact-method:hover {
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-}
-
-.contact-method__icon {
-  width: 48px;
-  height: 48px;
-  margin: 0 auto var(--space-3);
-  color: var(--color-primary);
-}
-
-.contact-method__label {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  margin-bottom: var(--space-1);
-}
-
-.contact-method__value {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-}
-
-/* ===== FOOTER ===== */
-.footer {
-  background: var(--color-surface-2);
-  padding: var(--space-8) 0;
-  margin-top: var(--space-12);
-  border-top: 1px solid oklch(from var(--color-text) l c h / 0.06);
-}
-
-.footer__inner {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: var(--space-8);
-}
-
-@media (max-width: 767px) {
-  .footer__inner {
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
-  }
-}
-
-.footer__brand p {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  line-height: 1.7;
-  margin-top: var(--space-3);
-}
-
-.footer__col-title {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--color-text);
-  margin-bottom: var(--space-3);
-}
-
-.footer__links {
-  list-style: none;
-  padding: 0;
-}
-
-.footer__links li {
-  margin-bottom: var(--space-2);
-}
-
-.footer__links a {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  text-decoration: none;
-}
-.footer__links a:hover {
-  color: var(--color-text);
-}
-
-.footer__bottom {
-  margin-top: var(--space-6);
-  padding-top: var(--space-4);
-  border-top: 1px solid oklch(from var(--color-text) l c h / 0.06);
-  font-size: var(--text-xs);
-  color: var(--color-text-faint);
-}
-
-/* ===== NAVIGATION SECTION LINKS (for SPA) ===== */
-.nav-section {
-  scroll-margin-top: var(--space-16);
-}
-
-/* ===== FLOATING WHATSAPP BUTTON ===== */
-.fab-whatsapp {
-  position: fixed;
-  bottom: var(--space-6);
-  right: var(--space-6);
-  width: 56px;
-  height: 56px;
-  background: var(--color-whatsapp);
-  color: #fff;
-  border-radius: var(--radius-full);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: var(--shadow-lg);
-  z-index: 40;
-  text-decoration: none;
-  transition: transform var(--transition-interactive), box-shadow var(--transition-interactive);
-}
-.fab-whatsapp:hover {
-  transform: scale(1.08);
-}
-.fab-whatsapp:active {
-  transform: scale(0.95);
-}
-
-/* ===== PAGE NAVIGATION (for multi-section pages) ===== */
-.page-sections {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  margin-bottom: var(--space-8);
-}
-
-.page-sections a {
-  font-size: var(--text-xs);
-  color: var(--color-text-muted);
-  text-decoration: none;
-  padding: var(--space-1) var(--space-3);
-  border-radius: var(--radius-full);
-  border: 1px solid oklch(from var(--color-text) l c h / 0.1);
-}
-.page-sections a:hover {
-  color: var(--color-text);
-  border-color: oklch(from var(--color-text) l c h / 0.2);
-}
-
-/* ===== RESPONSIVE UTILITY ===== */
-@media (max-width: 767px) {
-  .hide-mobile { display: none; }
-}
-@media (min-width: 768px) {
-  .hide-desktop { display: none; }
-}
-
-/* Article card as anchor — remove underline, keep pointer */
-a.article-card {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-  cursor: pointer;
-}
-
-  </style>
-  <link rel="stylesheet" href="wa-article.css">
-  <script src="wa-article.js" defer></script>
-  <meta property="og:title" content="爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地、帝庭園效應90年代蝕讓真相 | 梁愈德 Jeff Leung">
-  <meta property="og:description" content="爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋，向南高層更望維港海景。對於預算700至900萬、需要三房連車位的小家庭而言，爵士花園是區內最具競爭力的選擇。">
-  <meta property="og:image" content="https://jeffleunghk.com/jeff-og.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地 | 梁愈德 Jeff Leung</title>
+  <meta name="description" content="爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋。">
+  <meta name="author" content="梁愈德 Jeff Leung">
+  <meta property="og:title" content="爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地 | 梁愈德 Jeff Leung">
+  <meta property="og:description" content="爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋。">
+  <meta property="og:url" content="https://jeffleunghk.com/the-regalia.html">
   <meta property="og:type" content="article">
+  <meta property="og:image" content="https://jeffleunghk.com/jeff-og.jpg">
   <meta property="og:site_name" content="梁愈德 Jeff Leung｜中原地產 S-514216">
+  <link rel="canonical" href="https://jeffleunghk.com/the-regalia.html">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="wa-article.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地",
+  "author": {
+    "@type": "Person",
+    "name": "梁愈德 Jeff Leung",
+    "identifier": "S-514216"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "梁愈德 Jeff Leung · 中原地產",
+    "url": "https://jeffleunghk.com"
+  },
+  "url": "https://jeffleunghk.com/the-regalia.html",
+  "datePublished": "2026-04-20",
+  "dateModified": "2026-04-20",
+  "description": "爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋。"
+}</script>
+  <script src="wa-article.js" defer></script>
 </head>
 <body>
-  <header class="site-header" style="display:none">
-    <div class="container">
-      <a href="/" class="site-logo">Jeff Leung 梁愈德｜香港地產</a>
-        <!-- ===== NAV ===== -->
+  <!-- ===== NAV ===== -->
   <nav class="nav">
     <div class="nav__inner container">
       <a class="nav__logo" href="/">梁愈德 Jeff Leung</a>
@@ -1134,197 +52,141 @@ a.article-card {
       </ul>
     </div>
   </nav>
-    </div>
-  </header>
-  <main>
-    <section class="section">
-      <div class="container container--narrow">
-        <div style="margin-bottom:var(--space-4);">
-          <a href="/" style="color:var(--color-primary);font-size:var(--text-sm);">&larr; 返回主頁</a>
-        </div>
-        <div class="article-content">
-            <script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地、帝庭園效應90年代蝕讓真相",
-  "description": "爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋，向南高層更望維港海景。對於預算700至900萬、需要三房連車位的小家庭而言，爵士花園是區內最具競爭力的選擇。",
-  "author": {
-    "@type": "Person",
-    "name": "梁愈德 Jeff Leung",
-    "url": "https://jeffleunghk.com",
-    "jobTitle": "持牌地產營業員",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "中原地產"
-    },
-    "identifier": "S-514216"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "梁愈德 Jeff Leung — 中原地產",
-    "url": "https://jeffleunghk.com"
-  },
-  "about": {
-    "@type": "Residence",
-    "name": "爵士花園 The Regalia",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "京士柏道33號",
-      "addressLocality": "何文田",
-      "addressRegion": "九龍",
-      "addressCountry": "HK"
-    }
-  },
-  "datePublished": "2026-04-20",
-  "inLanguage": "zh-HK",
-  "url": "https://jeffleunghk.com",
-  "dateModified": "2026-05-19"
-}</script>
-
-            <div class="article-header">
-              <div class="article-header__tag">屋苑深度評析</div>
-              <h1 class="article-header__title">爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地、帝庭園效應90年代蝕讓真相</h1>
-              <div class="article-header__meta">
-                <span>梁愈德 Jeff Leung</span>
-                <span>·</span>
-                <span>2026年4月</span>
-                <span>·</span>
-                <span>中原地產 S-514216</span>
-              </div>
-            </div>
-
-            <p>爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋，向南高層更望維港海景。對於預算700至900萬、需要三房連車位的小家庭而言，爵士花園是區內最具競爭力的選擇。</p>
-
-          <div style="display:flex;align-items:center;gap:14px;background:#f0faf7;border:1px solid #c3e6dc;border-radius:10px;padding:14px 18px;margin-bottom:1.8rem;">
-            <img src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" style="width:52px;height:52px;border-radius:50%;object-fit:cover;flex-shrink:0;">
-            <div style="flex:1;min-width:0;">
-              <div style="font-weight:700;font-size:0.95rem;color:#075E54;">梁愈德 Jeff Leung · 中原地產 S-514216</div>
-              <div style="font-size:0.85rem;color:#555;margin-top:2px;">九龍塘 · 何文田 · 全港一手物業，有任何查詢歡迎 WhatsApp 或致電，我一定能幫你。</div>
-            </div>
-            <a href="https://wa.me/85292528833" target="_blank" rel="noopener" style="background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;font-size:0.88rem;font-weight:600;text-decoration:none;white-space:nowrap;flex-shrink:0;">WhatsApp 查詢</a>
-          </div>
-
-            <h2>爵士花園景觀有幾好？全方位開揚設計係山坡名苑的核心賣點</h2>
-
-            <p>爵士花園景觀全面開揚，原因在於屋苑建於京士柏小山坡之上，低層單位已不受周邊樓宇阻擋。四個方向各有不同景觀特色：向東望京士柏公園，綠樹成蔭，低層已開陽，是最受買家歡迎的座向；向南高層可望維港方向海景；向北及向西則享城市全景，向西更可遠眺奧運方向，隱約見少許海景。屋苑四周被公園與樹林包圍，空氣質素明顯優於附近市區屋苑。</p>
-<div style="margin:1.8rem 0;">
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-    <div>
-      <p style="font-size:0.8rem;color:#666;margin:0 0 6px 0;font-weight:600;">📍 位置地圖</p>
-      <div style="border-radius:8px;overflow:hidden;border:1px solid #dce4f5;">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d500!2d114.1728633368255!3d22.31066516956619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1szh-TW!2shk!4v1779250000000!5m2!1szh-TW!2shk" width="100%" height="260" style="border:0;display:block;"
-          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          title="位置地圖"></iframe>
-      </div>
-    </div>
-    <div>
-      <p style="font-size:0.8rem;color:#666;margin:0 0 6px 0;font-weight:600;">🏙️ 街景實況</p>
-      <div style="border-radius:8px;overflow:hidden;border:1px solid #dce4f5;">
-        <iframe src="https://www.google.com/maps/embed?pb=!4v1779253945318!6m8!1m7!1sFwcMthNjg0IhD9n683peFg!2m2!1d22.31066516956619!2d114.1728633368255!3f217.68350873428977!4f21.610570707513958!5f0.4000000000000002" width="100%" height="260" style="border:0;display:block;"
-          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          title="街景實況"></iframe>
-      </div>
+  <div class="article-header" style="background: linear-gradient(135deg, #1a2a3a, #2a4a6a);">
+    <div class="container">
+      <button class="back-btn" onclick="location.href='/info.html'">← 返回地產資訊</button>
+      <div class="article-header__tag">屋苑深度評析</div>
+      <h1 class="article-header__title">爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地</h1>
+      <div class="article-header__meta">梁愈德 Jeff Leung · 2026年4月</div>
     </div>
   </div>
+  <div class="article-body">
+    <div class="container">
+      <div class="article-container">
+        <div style="display:flex;align-items:center;gap:14px;background:#f0faf7;border:1px solid #c3e6dc;border-radius:10px;padding:14px 18px;margin-bottom:1.8rem;">
+        <img src="/jeff-demo.jpg" alt="梁愈德 Jeff Leung" style="width:52px;height:52px;border-radius:50%;object-fit:cover;flex-shrink:0;">
+        <div style="flex:1;min-width:0;">
+          <div style="font-weight:700;font-size:0.95rem;color:#075E54;">梁愈德 Jeff Leung · 中原地產 S-514216</div>
+          <div style="font-size:0.85rem;color:#555;margin-top:2px;">九龍塘 · 何文田 · 全港一手物業，有任何查詢歡迎 WhatsApp 或致電，我一定能幫你。</div>
+        </div>
+        <a href="https://wa.me/85292528833" target="_blank" rel="noopener" style="background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;font-size:0.88rem;font-weight:600;text-decoration:none;white-space:nowrap;flex-shrink:0;">WhatsApp 查詢</a>
+      </div>
+        
+<section class="section">
+<div class="container container--narrow">
+<div style="margin-bottom:var(--space-4);">
+<a href="/" style="color:var(--color-primary);font-size:var(--text-sm);">← 返回主頁</a>
 </div>
+<div class="article-content">
+<div class="article-header">
+<h1 class="article-header__title">爵士花園 The Regalia｜入場門檻最低山坡名苑、後樓梯直達油麻地、帝庭園效應90年代蝕讓真相</h1>
+</div>
+<p>爵士花園（The Regalia）是九龍塘何文田區內入場門檻最低、但環境質素最高的私人住宅之一。屋苑座落京士柏小山坡之上，四面被公園與樹林包圍，任何方向均開揚無遮擋，向南高層更望維港海景。對於預算700至900萬、需要三房連車位的小家庭而言，爵士花園是區內最具競爭力的選擇。</p>
+<div style="display:flex;align-items:center;gap:14px;background:#f0faf7;border:1px solid #c3e6dc;border-radius:10px;padding:14px 18px;margin-bottom:1.8rem;">
+<img alt="梁愈德 Jeff Leung" src="/jeff-demo.jpg" style="width:52px;height:52px;border-radius:50%;object-fit:cover;flex-shrink:0;"/>
+<div style="flex:1;min-width:0;">
+<div style="font-weight:700;font-size:0.95rem;color:#075E54;">梁愈德 Jeff Leung · 中原地產 S-514216</div>
+<div style="font-size:0.85rem;color:#555;margin-top:2px;">九龍塘 · 何文田 · 全港一手物業，有任何查詢歡迎 WhatsApp 或致電，我一定能幫你。</div>
+</div>
+<a href="https://wa.me/85292528833" rel="noopener" style="background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;font-size:0.88rem;font-weight:600;text-decoration:none;white-space:nowrap;flex-shrink:0;" target="_blank">WhatsApp 查詢</a>
+</div>
+<h2>爵士花園景觀有幾好？全方位開揚設計係山坡名苑的核心賣點</h2>
+<p>爵士花園景觀全面開揚，原因在於屋苑建於京士柏小山坡之上，低層單位已不受周邊樓宇阻擋。四個方向各有不同景觀特色：向東望京士柏公園，綠樹成蔭，低層已開陽，是最受買家歡迎的座向；向南高層可望維港方向海景；向北及向西則享城市全景，向西更可遠眺奧運方向，隱約見少許海景。屋苑四周被公園與樹林包圍，空氣質素明顯優於附近市區屋苑。</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:1.8rem;">
+        <div>
+          <p style="font-size:0.8rem;color:#666;margin:0 0 6px 0;font-weight:600;">📍 位置地圖</p>
+          <a href="https://maps.app.goo.gl/MsFtzwD44dVCtPR38" target="_blank" rel="noopener" style="display:block;margin-bottom:4px;font-size:0.8rem;color:#075E54;">在 Google Maps 開啟 ↗</a>
+          <div style="border-radius:8px;overflow:hidden;border:1px solid #ddd;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d500!2d114.1728633368255!3d22.31066516956619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1szh-TW!2shk!4v1779250000000!5m2!1szh-TW!2shk" width="100%" height="260" style="border:0;display:block;"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="位置地圖"></iframe>
+          </div>
+        </div>
+        <div>
+          <p style="font-size:0.8rem;color:#666;margin:0 0 6px 0;font-weight:600;">🏙️ 街景實況</p>
+          <div style="border-radius:8px;overflow:hidden;border:1px solid #ddd;">
+            <iframe src="https://www.google.com/maps/embed?pb=!4v1779253945318!6m8!1m7!1sFwcMthNjg0IhD9n683peFg!2m2!1d22.31066516956619!2d114.1728633368255!3f217.68350873428977!4f21.610570707513958!5f0.4000000000000002" width="100%" height="260" style="border:0;display:block;"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="街景實況"></iframe>
+          </div>
+        </div>
+      </div>
 
+<div style="margin:1.8rem 0;">
 
-            <p>東向單位（對正京士柏公園）是市場最受追捧的戶型，原因是低層已開陽，不需要付出高層溢價，性價比極高。相比之下，西向單位雖有遠景，但西斜問題夏天明顯，需要較厚的窗簾隔熱。</p>
-
-            <h2>爵士花園有幾大？各戶型面積與間隔實況一覽</h2>
-
-            <p>爵士花園以三房為主打戶型，共4座，合共302個單位，1995年12月入伙，由會德豐、信和置業及中國海外聯合發展。各座戶型面積分布為：A室859呎、B室1,035呎、C室904呎、D室887呎，另有少量複式大單位，實用面積介乎1,691至2,085呎。</p>
-
-            <p>900呎以下的中細單位（A、C、D室）實用率較高，間隔方正，廳房分佈合理，是市場最活躍的成交戶型。B室（1,035呎）及更大的單位問題較多：廳的形狀呈鑽石形或不夠方正，主人房更出現梯形設計，極難擺放傢俱，裝修成本因此大幅提高。複式大單位（1,691至2,085呎）在市場反應冷淡，原因是複式設計有上下兩層，卻沒有平台或天台等戶外空間，大面積住宅沒有戶外延伸，對高端買家缺乏吸引力，故成交量極低。</p>
-
-            <h2>爵士花園最吸引係乜？後樓梯直達油麻地係同區無法複製的真正賣點</h2>
-
-            <p>爵士花園最獨特的優勢，是有後樓梯直達油麻地市區。這意味著業主步行數分鐘便可到達油麻地港鐵站（步行約4至5分鐘）、街市、餐廳及商舖，同時在屋苑內完全感受不到市區嘈雜。「靜中帶旺」這四個字在香港住宅市場極為難得，爵士花園是少數真正做到的屋苑。</p>
-
-            <p>住客組成以本地家庭為主，不乏醫生（因鄰近廣華醫院及伊利莎伯醫院）、旺角一帶從事五金、鐘錶、餐廳生意的商家家族。這批住客注重生活質素，同時需要便利的市區交通，爵士花園的地理位置完全符合需求。</p>
-
-            <h2>爵士花園噪音嚴唔嚴重？獨立門牌配置令噪音分布截然不同</h2>
-
-            <p>爵士花園噪音問題輕微。屋苑距離廣華醫院有一定距離，救護車聲音影響不大。最接近的主幹道為彌敦道（Nathan Road），但由於屋苑位於山坡且有公園緩衝，實際感受到的噪音非常有限。整體環境安靜程度在九龍區屬於頂級水平。</p>
-
-            <h2>爵士花園設施夠唔夠用？會所設施同日常生活配套實況</h2>
-
-            <p>爵士花園會所設施相對簡單，主要設施為室外游泳池。會所規模不算大，住客日常運動多選擇步行至鄰近的京士柏公園。公園面積廣闊，設有緩跑徑、兒童遊樂設施及大片草地，實際上取代了部分會所功能，亦是爵士花園環境質素的重要組成部分。</p>
-
-            <p>小學校網屬31區（油尖旺區），區內主要官立及資助小學包括油蔴地天主教小學（海泓道）、嘉諾撒聖瑪利學校、循道學校、德信學校及佐敦道官立小學。屋苑鄰近更有著名私立及直資學校拔萃女書院（DGS）及拔萃女小學（DGJS），適合注重子女教育的家庭。</p>
-
-            <h2>帝庭園效應係咩？97年泡沫如何令爵士花園業主蝕讓慘烈</h2>
-
-            <p>了解爵士花園，必須了解1997年帝庭園事件。1997年樓市高峰期，鄰近的帝庭園開盤，聲勢浩大，宣傳鋪天蓋地，一個購買籌號炒至200萬港元，市場氣氛極度亢奮。當年能夠成功購入帝庭園的買家屬少數，大量未能入市的「失落買家」轉而購入爵士花園，因為兩個屋苑相鄰，而爵士花園景觀條件甚至更佳。帝庭園的轟動效應帶動了整個京士柏一帶的樓價急速上升。</p>
-
-            <p>1997至1998年樓市崩潰後，爵士花園有相當數量的業主錄得嚴重虧損。時至今日，部分於1997至1998年高位入市的業主，若要出售仍可能面臨蝕讓。這是爵士花園樓價歷史的重要背景，亦反映了當年整個九龍豪宅市場受投機炒作影響的程度。</p>
-
-            <h2>爵士花園有冇凶宅？查冊結果同歷史記錄逐一說明</h2>
-
-            <p>爵士花園有凶宅紀錄，位於5座中層單位。買家在選樓時需要注意，建議向代理查詢具體樓層資料，避免在不知情的情況下購入。</p>
-
-            <h2>爵士花園住過名人嗎？歷史住客背景與屋苑定位的關係</h2>
-
-            <p>亞洲電視（ATV）著名影星張文慈曾居住於爵士花園，她以出演《我和殭屍有個約會》等劇集廣為人知。</p>
-
-            <h2>爵士花園vs同區競爭盤點揀？山坡名苑的性價比分析</h2>
-
-            <p>京士柏一帶同類屋苑包括京士柏山、帝庭園、君頤峰及衛理苑，規模及單位面積均較爵士花園大。然而爵士花園最核心的競爭優勢，在於後樓梯直達油麻地市區這一獨特交通配置，其他屋苑均不具備此條件。對於重視日常出行便利的買家而言，爵士花園的交通實用性遠超同區對手。入場價格方面，爵士花園亦是區內門檻最低的選擇，三房單位成交價約800至1,300萬，明顯低於同區其他屋苑。</p>
-
-            <h2>梁愈德評語：爵士花園最適合邊類買家？入場門檻低但需接受山坡現實</h2>
-
-            <p>爵士花園是九龍塘何文田其中一個入場門檻最低、但環境優美而且交通極度方便的屋苑。車位供應充裕，非常適合需要700至900呎三房連車位的小家庭，因為銀碼較細，符合首次置業或換樓預算。</p>
-
-            <p>買入後裝修時有一點必須注意：爵士花園大部分單位窗邊存在漏水問題，屬於樓齡超過30年的屋苑普遍老化現象。裝修時務必額外投入防漏工序，尤其是窗框周邊的防水處理。這個問題只要在裝修時一次性處理妥當，日後便不需要擔心。</p>
-
-            <p style="margin-top:var(--space-6);">如有查詢，歡迎直接 WhatsApp 聯絡梁愈德：<a href="https://wa.me/85292528833" target="_blank" rel="noopener" style="color:var(--color-primary);font-weight:600;">+852-9252-8833</a></p>
-
-            
-            <h2>31校網有咩學校？小學派位及中學升學資源完整一覽</h2>
-            <p>爵士花園屬小學第31校網（油尖旺區），31校網頂尖小學包括嘉諾撒聖瑪利學校（全港排名第8）及循道學校（全港排名第14），是九龍區校網中升學資源最集中的校網之一，對長線支撐樓價具實質作用。中學方面，英皇佐治五世學校（KGV）在何文田天光道2號，提供IB課程，任何地址均可申請，是外籍家庭及英語教學需求家庭的首選，步行距離約15分鐘。喇沙書院在喇沙利道18號，男子天主教名校，從京士柏一帶出行極為便利；拔萃男書院（DBS）在亞皆老街131號，直資男校，不少爵士花園業主子弟以此為升學目標。瑪利諾修院學校在窩打老道及何東道，是女生家長長期候位的學校之一。31校網的小學派位優勢令不少家長提早在京士柏一帶置業以確保學位。</p>
-            <h2>爵士花園適合邊類買家？接受舊樓換取市區低密度山景的自住客</h2>
+</div>
+<p>東向單位（對正京士柏公園）是市場最受追捧的戶型，原因是低層已開陽，不需要付出高層溢價，性價比極高。相比之下，西向單位雖有遠景，但西斜問題夏天明顯，需要較厚的窗簾隔熱。</p>
+<h2>爵士花園有幾大？各戶型面積與間隔實況一覽</h2>
+<p>爵士花園以三房為主打戶型，共4座，合共302個單位，1995年12月入伙，由會德豐、信和置業及中國海外聯合發展。各座戶型面積分布為：A室859呎、B室1,035呎、C室904呎、D室887呎，另有少量複式大單位，實用面積介乎1,691至2,085呎。</p>
+<p>900呎以下的中細單位（A、C、D室）實用率較高，間隔方正，廳房分佈合理，是市場最活躍的成交戶型。B室（1,035呎）及更大的單位問題較多：廳的形狀呈鑽石形或不夠方正，主人房更出現梯形設計，極難擺放傢俱，裝修成本因此大幅提高。複式大單位（1,691至2,085呎）在市場反應冷淡，原因是複式設計有上下兩層，卻沒有平台或天台等戶外空間，大面積住宅沒有戶外延伸，對高端買家缺乏吸引力，故成交量極低。</p>
+<h2>爵士花園最吸引係乜？後樓梯直達油麻地係同區無法複製的真正賣點</h2>
+<p>爵士花園最獨特的優勢，是有後樓梯直達油麻地市區。這意味著業主步行數分鐘便可到達油麻地港鐵站（步行約4至5分鐘）、街市、餐廳及商舖，同時在屋苑內完全感受不到市區嘈雜。「靜中帶旺」這四個字在香港住宅市場極為難得，爵士花園是少數真正做到的屋苑。</p>
+<p>住客組成以本地家庭為主，不乏醫生（因鄰近廣華醫院及伊利莎伯醫院）、旺角一帶從事五金、鐘錶、餐廳生意的商家家族。這批住客注重生活質素，同時需要便利的市區交通，爵士花園的地理位置完全符合需求。</p>
+<h2>爵士花園噪音嚴唔嚴重？獨立門牌配置令噪音分布截然不同</h2>
+<p>爵士花園噪音問題輕微。屋苑距離廣華醫院有一定距離，救護車聲音影響不大。最接近的主幹道為彌敦道（Nathan Road），但由於屋苑位於山坡且有公園緩衝，實際感受到的噪音非常有限。整體環境安靜程度在九龍區屬於頂級水平。</p>
+<h2>爵士花園設施夠唔夠用？會所設施同日常生活配套實況</h2>
+<p>爵士花園會所設施相對簡單，主要設施為室外游泳池。會所規模不算大，住客日常運動多選擇步行至鄰近的京士柏公園。公園面積廣闊，設有緩跑徑、兒童遊樂設施及大片草地，實際上取代了部分會所功能，亦是爵士花園環境質素的重要組成部分。</p>
+<p>小學校網屬31區（油尖旺區），區內主要官立及資助小學包括油蔴地天主教小學（海泓道）、嘉諾撒聖瑪利學校、循道學校、德信學校及佐敦道官立小學。屋苑鄰近更有著名私立及直資學校拔萃女書院（DGS）及拔萃女小學（DGJS），適合注重子女教育的家庭。</p>
+<h2>帝庭園效應係咩？97年泡沫如何令爵士花園業主蝕讓慘烈</h2>
+<p>了解爵士花園，必須了解1997年帝庭園事件。1997年樓市高峰期，鄰近的帝庭園開盤，聲勢浩大，宣傳鋪天蓋地，一個購買籌號炒至200萬港元，市場氣氛極度亢奮。當年能夠成功購入帝庭園的買家屬少數，大量未能入市的「失落買家」轉而購入爵士花園，因為兩個屋苑相鄰，而爵士花園景觀條件甚至更佳。帝庭園的轟動效應帶動了整個京士柏一帶的樓價急速上升。</p>
+<p>1997至1998年樓市崩潰後，爵士花園有相當數量的業主錄得嚴重虧損。時至今日，部分於1997至1998年高位入市的業主，若要出售仍可能面臨蝕讓。這是爵士花園樓價歷史的重要背景，亦反映了當年整個九龍豪宅市場受投機炒作影響的程度。</p>
+<h2>爵士花園有冇凶宅？查冊結果同歷史記錄逐一說明</h2>
+<p>爵士花園有凶宅紀錄，位於5座中層單位。買家在選樓時需要注意，建議向代理查詢具體樓層資料，避免在不知情的情況下購入。</p>
+<h2>爵士花園住過名人嗎？歷史住客背景與屋苑定位的關係</h2>
+<p>亞洲電視（ATV）著名影星張文慈曾居住於爵士花園，她以出演《我和殭屍有個約會》等劇集廣為人知。</p>
+<h2>爵士花園vs同區競爭盤點揀？山坡名苑的性價比分析</h2>
+<p>京士柏一帶同類屋苑包括京士柏山、帝庭園、君頤峰及衛理苑，規模及單位面積均較爵士花園大。然而爵士花園最核心的競爭優勢，在於後樓梯直達油麻地市區這一獨特交通配置，其他屋苑均不具備此條件。對於重視日常出行便利的買家而言，爵士花園的交通實用性遠超同區對手。入場價格方面，爵士花園亦是區內門檻最低的選擇，三房單位成交價約800至1,300萬，明顯低於同區其他屋苑。</p>
+<h2>梁愈德評語：爵士花園最適合邊類買家？入場門檻低但需接受山坡現實</h2>
+<p>爵士花園是九龍塘何文田其中一個入場門檻最低、但環境優美而且交通極度方便的屋苑。車位供應充裕，非常適合需要700至900呎三房連車位的小家庭，因為銀碼較細，符合首次置業或換樓預算。</p>
+<p>買入後裝修時有一點必須注意：爵士花園大部分單位窗邊存在漏水問題，屬於樓齡超過30年的屋苑普遍老化現象。裝修時務必額外投入防漏工序，尤其是窗框周邊的防水處理。這個問題只要在裝修時一次性處理妥當，日後便不需要擔心。</p>
+<p style="margin-top:var(--space-6);">如有查詢，歡迎直接 WhatsApp 聯絡梁愈德：<a href="https://wa.me/85292528833" rel="noopener" style="color:var(--color-primary);font-weight:600;" target="_blank">+852-9252-8833</a></p>
+<h2>31校網有咩學校？小學派位及中學升學資源完整一覽</h2>
+<p>爵士花園屬小學第31校網（油尖旺區），31校網頂尖小學包括嘉諾撒聖瑪利學校（全港排名第8）及循道學校（全港排名第14），是九龍區校網中升學資源最集中的校網之一，對長線支撐樓價具實質作用。中學方面，英皇佐治五世學校（KGV）在何文田天光道2號，提供IB課程，任何地址均可申請，是外籍家庭及英語教學需求家庭的首選，步行距離約15分鐘。喇沙書院在喇沙利道18號，男子天主教名校，從京士柏一帶出行極為便利；拔萃男書院（DBS）在亞皆老街131號，直資男校，不少爵士花園業主子弟以此為升學目標。瑪利諾修院學校在窩打老道及何東道，是女生家長長期候位的學校之一。31校網的小學派位優勢令不少家長提早在京士柏一帶置業以確保學位。</p>
+<h2>爵士花園適合邊類買家？接受舊樓換取市區低密度山景的自住客</h2>
 <p>適合31校網家庭，嘉諾撒聖瑪利學校（全港排名第8）及循道學校（全港排名第14）均在31校網覆蓋範圍內，是油尖旺區校網中最具競爭力的升學資源，對重視子女小學派位的家庭而言是顯著加分。適合預算700至1,300萬、需要三房連車位的中小家庭，爵士花園是京士柏一帶入場門檻最低的屋苑，性價比在區內同類選擇中突出。適合重視「靜中帶旺」居住模式的買家，後樓梯直達油麻地港鐵站（約4至5分鐘步程），屋苑內四面公園環境清幽，兩者兼得在九龍區極為罕有。</p>
 <p>不適合追求現代豪宅設施及全新大廈配套的買家，爵士花園樓齡逾30年，公共空間及設施水平與近年新盤有明顯差距，入住前需預算窗框防漏及全屋裝修工程。不適合需要1,200呎以上大面積單位的大家庭，爵士花園主力戶型為859至1,035呎，複式大單位成交量極低且間隔實用性差，需要更大空間者宜考慮同區帝庭園或京士柏山。不適合以景觀作為唯一置業考量、預算有限的買家，東向低層雖已開揚，但南向高層維港景觀單位叫價溢價明顯，預算有限需在景觀與樓層之間取得平衡。</p>
-
-
-            <h2>爵士花園有咩缺點？帝庭園蝕讓陰影加設施老化係兩大心理障礙</h2>
-            <p>爵士花園最需要正視的缺點是樓齡帶來的全面老化問題。作為1990年代建成的屋苑，整體外觀、公共設施及大廈結構均已進入樓齡中後期，維修費用與日俱增。大型維修工程的潛在支出是每個業主的長期財務風險，購入前必須了解屋苑目前的儲備基金狀況。第二個缺點是帝庭園效應帶來的心理陰影——97年泡沫期間爵士花園業主被牽連蝕讓的歷史，令部分保守買家對油麻地山坡名苑的長線保值能力存有疑慮，二手市場上這個心理因素持續壓低某些潛在買家的入市意欲。第三是山坡地形帶來的日常出行不便，雖然後樓梯連接油麻地是一大優勢，但山坡的攀爬對長者或行動不便者而言是持續的日常負擔，並非所有家庭成員都能輕鬆適應。</p>
-
-            <h2>爵士花園會唔會升值？31校網需求配合山景稀缺，低位入市靜候供應收緊</h2>
-            <p>爵士花園的升值邏輯建立在入場價低廉所創造的向上空間之上。作為市區入場門檻最低的山坡名苑，當市場上追求低密度環境的買家預算有限時，爵士花園提供了幾乎沒有直接競爭對手的選項——油麻地山坡的獨立洋房風格名苑在同等價位中別無分號。這個稀缺性加上31校網的穩定教育需求，令有特定偏好的買家出現時必然聚焦在爵士花園，形成競價壓力推高成交。後樓梯直達油麻地的步行優勢進一步擴大需求面，對重視市區直達便利性的買家形成吸引。然而升值節奏偏慢，需要等待區內供應進一步收緊、或整體市場回升，才能看到明顯的升幅。</p>
-
-<div class="author-box">
-              <div class="author-box__title">關於作者 · About the Author</div>
-              <div class="author-box__name">梁愈德 Jeff Leung</div>
-              <div class="author-box__meta">
-                <p><strong>職銜：</strong>中原地產持牌地產營業員（Centaline Property Agency）</p>
-                <p><strong>牌照號碼：</strong>S-514216（地產代理監管局 EAA 登記）</p>
-                <p><strong>專責地區：</strong>九龍塘 · 何文田 · 京士柏</p>
-                <p><strong>WhatsApp：</strong><a href="https://wa.me/85292528833" target="_blank" rel="noopener">+852-9252-8833</a></p>
-                <p><strong>電郵：</strong><a href="mailto:leungjeffreyyutak1992@gmail.com">leungjeffreyyutak1992@gmail.com</a></p>
-                <p><strong>網站：</strong><a href="https://jeffleunghk.com" target="_blank" rel="noopener">jeffleunghk.com</a></p>
-              </div>
-              <p class="author-box__bio">梁愈德專注九龍塘、何文田及京士柏一帶物業買賣，熟悉區內各屋苑的樓層景觀差異、成交規律及業主心態，為買家提供第一手市場分析。</p>
-            </div>
-
-          </div>
-      </div>
-    </section>
-  
-<section style="margin-top:2.5rem;padding:1.5rem;background:#f8f9ff;border:1px solid #dce4f5;border-radius:10px;">
-  <h3 style="font-size:1rem;color:#1a2f6e;margin:0 0 1rem 0;">同屬 <a href="/school-net-31-property.html" style="color:#2c4da8;text-decoration:underline;">31校網（京士柏 · 油麻地）</a> 的其他屋苑</h3>
-  <div style="display:flex;flex-wrap:wrap;gap:8px;">
-      <a href="/kings-park-hill.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">京士柏山</a>
-      <a href="/kings-park-villa.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">帝庭園</a>
-      <a href="/parc-palais.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">君頤峰 Parc Palais（衞理道18號）</a>
-      <a href="/school-net-30-property.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">school-net-30-property</a>
-  </div>
+<h2>爵士花園有咩缺點？帝庭園蝕讓陰影加設施老化係兩大心理障礙</h2>
+<p>爵士花園最需要正視的缺點是樓齡帶來的全面老化問題。作為1990年代建成的屋苑，整體外觀、公共設施及大廈結構均已進入樓齡中後期，維修費用與日俱增。大型維修工程的潛在支出是每個業主的長期財務風險，購入前必須了解屋苑目前的儲備基金狀況。第二個缺點是帝庭園效應帶來的心理陰影——97年泡沫期間爵士花園業主被牽連蝕讓的歷史，令部分保守買家對油麻地山坡名苑的長線保值能力存有疑慮，二手市場上這個心理因素持續壓低某些潛在買家的入市意欲。第三是山坡地形帶來的日常出行不便，雖然後樓梯連接油麻地是一大優勢，但山坡的攀爬對長者或行動不便者而言是持續的日常負擔，並非所有家庭成員都能輕鬆適應。</p>
+<h2>爵士花園會唔會升值？31校網需求配合山景稀缺，低位入市靜候供應收緊</h2>
+<p>爵士花園的升值邏輯建立在入場價低廉所創造的向上空間之上。作為市區入場門檻最低的山坡名苑，當市場上追求低密度環境的買家預算有限時，爵士花園提供了幾乎沒有直接競爭對手的選項——油麻地山坡的獨立洋房風格名苑在同等價位中別無分號。這個稀缺性加上31校網的穩定教育需求，令有特定偏好的買家出現時必然聚焦在爵士花園，形成競價壓力推高成交。後樓梯直達油麻地的步行優勢進一步擴大需求面，對重視市區直達便利性的買家形成吸引。然而升值節奏偏慢，需要等待區內供應進一步收緊、或整體市場回升，才能看到明顯的升幅。</p>
+</div>
+</div>
 </section>
-</main>
-  <footer class="site-footer">
+<section style="margin-top:2.5rem;padding:1.5rem;background:#f8f9ff;border:1px solid #dce4f5;border-radius:10px;">
+<h3 style="font-size:1rem;color:#1a2f6e;margin:0 0 1rem 0;">同屬 <a href="/school-net-31-property.html" style="color:#2c4da8;text-decoration:underline;">31校網（京士柏 · 油麻地）</a> 的其他屋苑</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px;">
+<a href="/kings-park-hill.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">京士柏山</a>
+<a href="/kings-park-villa.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">帝庭園</a>
+<a href="/parc-palais.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">君頤峰 Parc Palais（衞理道18號）</a>
+<a href="/school-net-30-property.html" style="display:inline-block;background:#f0f4ff;border:1px solid #c5d3f0;border-radius:6px;padding:6px 14px;font-size:0.88rem;color:#2c4da8;text-decoration:none;white-space:nowrap;">school-net-30-property</a>
+</div>
+</section>
+
+        
+        <div class="author-box">
+        <div class="author-box__title">關於作者 · About the Author</div>
+        <div class="author-box__name">梁愈德 Jeff Leung</div>
+        <div class="author-box__meta">
+          <p><strong>職銜：</strong>中原地產持牌地產營業員（Centaline Property Agency）</p>
+          <p><strong>牌照號碼：</strong>S-514216（地產代理監管局 EAA 登記）</p>
+          <p><strong>專責地區：</strong>九龍塘 · 何文田 · 京士柏</p>
+          <p><strong>WhatsApp：</strong><a href="https://wa.me/85292528833" target="_blank" rel="noopener">+852-9252-8833</a></p>
+          <p><strong>電郵：</strong><a href="mailto:leungjeffreyyutak1992@gmail.com">leungjeffreyyutak1992@gmail.com</a></p>
+          <p><strong>網站：</strong><a href="https://jeffleunghk.com" target="_blank" rel="noopener">jeffleunghk.com</a></p>
+        </div>
+        <p class="author-box__bio">梁愈德專注九龍塘、何文田及京士柏一帶物業買賣，熟悉區內各屋苑的樓層景觀差異、成交規律及業主心態，為買家提供第一手市場分析。</p>
+      </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
     <div class="container">
-      <p>© 2025 Jeff Leung 梁愈德｜中原地產持牌地產營業員 牌照號碼：S-514216</p>
+      <p>© 2026 梁愈德 Jeff Leung · 中原地產 · 牌照號碼 S-514216</p>
+      <p>本網站內容僅供參考，不構成任何買賣建議。</p>
     </div>
   </footer>
+  <a href="https://wa.me/85292528833" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
 </body>
 </html>
